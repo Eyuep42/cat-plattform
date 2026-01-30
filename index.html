@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cat Facts</title>
+    <script defer src="index.js"></script>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 50px;
+        }
+
+        .factsBox {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            padding: 20px 30px;
+            max-width: 600px;
+            width: 100%;
+        }
+
+        #randomImage {
+            width: 100%;
+            max-width: 400px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            padding: 20px 30px;
+        }
+
+        .facts h2 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        #factsList {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        #factsList li {
+            background: #e0f7fa;
+            padding: 10px 15px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+
+        #factsList li:hover {
+            background: #b2ebf2;
+        }
+
+        #factsList::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        #factsList::-webkit-scrollbar-thumb {
+            background: #00bcd4;
+            border-radius: 4px;
+        }
+
+        #factsList::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+    </style>
+</head>
+<body>
+<div class="factsBox">
+    <div class="facts">
+        <h2>Cat Facts Updates Every 10 Seconds</h2>
+        <ul id="factsList"></ul>
+
+        <h2>Random Cat Image</h2>
+        <div>
+            <img id="randomImage" src="https://cataas.com/cat">
+        </div>
+    </div>
+</div>
+</body>
+</html>
